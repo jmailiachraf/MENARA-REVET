@@ -1,0 +1,400 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #080808;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+
+
+.navbar {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    padding: 20px 9%;
+        background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(6px); 
+             
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;  
+}
+
+.logo {
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;        
+}
+
+.logo span {
+    color: #d4b16a;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    white-space: nowrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d4b16a;
+}
+
+.instagram {
+    border: 2px solid #777;
+    border-radius: 50px;
+    padding: 15px 40px;
+}
+
+
+
+.logo-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-title img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+
+.services {
+    padding: 100px 9%;
+    background:rgba(0, 0, 0, 0.45);   
+    color: white;
+    text-align: center;
+}
+
+.services h2,
+.contact h2 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    margin-bottom: 80px;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    flex: 1;
+    min-width: 250px;
+    max-width: 450px;
+    padding: 40px 30px;
+    border: 1px solid #444;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    border-color: #d4b16a;
+}
+
+.service-card h3 {
+    color: #d4b16a;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.service-card p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+
+.contact {
+    padding: 100px 9%;
+    background: rgba(0, 0, 0, 0.55);
+    color: white;
+    text-align: center;
+}
+
+.contact p {
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.contact-info a {
+    color: #d4b16a;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.contact-info a:hover {
+    color: white;
+}
+
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .instagram {
+        padding: 10px 15px;
+    }
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.logo img {
+    height: 55px;        
+    width: auto;
+    object-fit: contain;
+}
+
+.logo-text span {
+    color: #d4b16a;
+}
+@media (min-width: 769px) {
+
+    .navbar {
+        padding: 15px 3%;         
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    .logo-title img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .nav-links {
+        gap: 28px;
+    }
+
+    .nav-links a {
+        font-size: 15px;
+    }
+
+    .instagram {
+        padding: 12px 30px;
+    }
+
+}
+.logo {
+    word-spacing: 0.4em;   /
+}
+
+.services,
+.contact {
+    background: rgba(0, 0, 0, 0.55);
+}
+
+form {
+    display: flex;
+    flex-direction: column;    
+    gap: 18px;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 35px 30px;
+    background: rgba(0, 0, 0, 0.45);
+    border: 1px solid rgba(212, 177, 106, 0.4);
+    border-radius: 14px;
+    backdrop-filter: blur(8px);
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 14px 18px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: white;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+    color-scheme: dark;          
+}
+
+form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+form input::placeholder,
+form textarea::placeholder {
+    color: #bbb;
+}
+
+form select option {
+    background: #111;
+    color: white;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #d4b16a;
+    background: rgba(255, 255, 255, 0.12);
+}
+
+form button {
+    padding: 15px;
+    font-size: 17px;
+    font-weight: bold;
+    color: #111;
+    background: #d4b16a;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+#reserver {
+    flex: 0 0 100%;       
+    width: 100%;
+    margin: 60px auto 0;
+    text-align: center;
+}
+
+#reserver form {
+    margin: 0 auto;       
+}
+
+.galerie {
+    padding: 100px 9%;
+    background: rgba(0, 0, 0, 0.55);   
+    color: white;
+    text-align: center;
+}
+
+.galerie h2 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.galerie > p {
+    color: #ccc;
+    margin-bottom: 50px;
+}
+
+.galerie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.galerie-grid img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #444;
+    transition: 0.3s;
+}
+
+.galerie-grid img:hover {
+    transform: scale(1.04);
+    border-color: #d4b16a;
+}
+/* ===== GALERIE ===== */
+
+.galerie {
+    padding: 100px 9%;
+    background: rgba(0, 0, 0, 0.55);   /* nafs dlam dyal services w contact */
+    color: white;
+    text-align: center;
+}
+
+.galerie h2 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.galerie > p {
+    color: #ccc;
+    margin-bottom: 50px;
+}
+
+.galerie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}

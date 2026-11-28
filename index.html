@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title> web site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="vid3.mp4" type="video/mp4">
+    </video>
+
+    <nav class="navbar">
+
+        <div class="logo-title">
+            <img src="Logo Menara Revet.png" alt="Logo">
+            <a href="#" class="logo">MENARA   REVET<span>.</span></a>
+        </div>
+
+        <div class="nav-links">
+            <a href="#services">Services</a>
+            <a href="#reserver">Réserver</a>
+            <a href="#galerie">Galerie</a>
+            <a href="#contact">Contact</a>
+            <a href="https://www.instagram.com/achrafjmaili/" target="_blank" class="instagram">INSTAGRAM</a>
+        </div>
+
+    </nav>
+    <section class="galerie" id="galerie">
+    <h2>Notre Galerie</h2>
+    <p>Découvrez quelques-uns de nos travaux.</p>
+
+    <div class="galerie-grid">
+        <img src="p8 (1).jpg" alt="Travaux 1">
+        <img src="p4 (1).jpg" alt="Travaux 2">
+        <img src="p9 (1).jpg" alt="Travaux 3">
+        <img src="p6 (1).jpg" alt="Travaux 4">
+        <img src="p5 (1).jpg" alt="Travaux 5">
+        <img src="p10 (1).jpg" alt="Travaux 6">
+    </div>
+</section>
+
+    <!-- SERVICES -->
+
+<section class="services" id="services">
+
+    <h2>Nos Services</h2>
+
+    <div class="services-container">
+
+        <div class="service-card">
+            <h3>Travaux de Construction</h3>
+            <p>
+                Des solutions de construction adaptées
+                à vos besoins.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>Travaux Divers</h3>
+            <p>
+                Des travaux de qualité pour tous vos projets.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2>Contactez-nous</h2>
+
+    <p>Vous avez un projet ? Contactez-nous.</p>
+
+    <div class="contact-info">
+
+        <a href="tel:+212661567400">
+            +212 661 567 400
+        </a>
+
+        <a href="mailto:abdel201026@hotmail.fr">
+            abdel201026@hotmail.fr
+        </a>
+ <!-- RESERVATION -->
+
+<section class="reservation" id="reserver">
+
+    <h2>Réserver</h2>
+
+    <p>Remplissez le formulaire pour demander votre réservation.</p>
+
+    <form id="reservationForm">
+
+        <input
+            type="text"
+            id="nom"
+            placeholder="Votre nom"
+            required
+        >
+
+        <input
+            type="tel"
+            id="telephone"
+            placeholder="Votre téléphone"
+            required
+        >
+
+        <select id="service" required>
+            <option value="">Choisir un service</option>
+            <option value="Travaux de Construction">
+                Travaux de Construction
+            </option>
+            <option value="Travaux Divers">
+                Travaux Divers
+            </option>
+        </select>
+
+        <input
+            type="date"
+            id="date"
+            required
+        >
+
+        <textarea
+            id="message"
+            placeholder="Décrivez votre projet..."
+        ></textarea>
+
+        <button type="submit">
+            Envoyer ma réservation
+        </button>
+
+    </form>
+
+</section>
+    </div>
+
+</section>
+</body>
+</html>
