@@ -1,2 +1,10 @@
 # MENARA-REVET
-web for menara revet service
+
+Site web pour le service Menara Revet.
+
+## Technologies
+- HTML
+- CSS
+
+## Auteur
+Achraf Jmaili
